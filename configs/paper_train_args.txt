@@ -1,0 +1,24 @@
+--split_by subject
+--monitor_metric pr_auc
+--batch_size 32
+--epochs 20
+--k 5
+--cross_modal_mode cross_attn
+--temporal_mode concat
+--classifier_mode gnn
+--graph_views text,ts,global
+--graph_fusion_mode attention
+--graph_layer_type gcn
+--graph_coherent_batches
+--graph_context_neighbors 8
+--graph_anchor_ratio 0.625
+--graph_min_similarity 0.05
+--ts_encoder_type lstm
+--ts_bidirectional
+--fusion_dim 128
+--gnn_hidden_dim 64
+--focal_alpha 0.25
+--focal_gamma 2.0
+--use_text_embedding_cache
+--amp
+--tf32

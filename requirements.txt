@@ -1,0 +1,9 @@
+numpy
+pandas
+torch
+transformers
+accelerate
+huggingface_hub
+sqlalchemy
+psycopg2-binary
+tqdm
